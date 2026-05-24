@@ -1,7 +1,7 @@
 {
-  "name": "discovery-api",
+  "name": "HatClient-Webhook-API",
   "version": "1.0.0",
-  "description": "Game Discovery Network API",
+  "description": "HatClient Webhook API",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
