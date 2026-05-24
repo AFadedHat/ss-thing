@@ -22,7 +22,7 @@ export default {
             { name: "**Total Playing**", value: `\`${parseInt(totalPlaying) || 0}\``, inline: true },
             { name: "**Place ID**", value: `\`${parseInt(placeId) || 0}\``, inline: true }
           ],
-          footer: { text: "Discovery Network API" },
+          footer: { text: "HatClient Server Side" },
           timestamp: new Date().toISOString()
         }]
       const response = await fetch(env.WEBHOOK_URL, {
